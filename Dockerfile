@@ -24,5 +24,5 @@ COPY app ./app
 COPY exports ./exports
 RUN chown -R aegis:aegis /app
 USER aegis
-EXPOSE 8000
+EXPOSE 10000
 CMD ["sh", "-c", "exec uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-10000}"]
