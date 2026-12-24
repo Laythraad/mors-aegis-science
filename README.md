@@ -54,7 +54,7 @@ Install the development dependencies and run the test suite:
 
 ```bash
 python -m pip install -r requirements-dev.txt
-pytest -q
+PYTHONPATH=. pytest -q
 ruff check app tests
 ```
 
